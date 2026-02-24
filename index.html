@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <!-- Google Font: Modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header">
+      <nav class="navbar container">
+        <!-- Edit Logo/Brand Name Here -->
+        <a href="#hero" class="logo">Portfolio</a>
+
+        <!-- Main Navigation Links -->
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO SECTION: Full viewport with parallax effect -->
+      <section id="hero" class="hero section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <!-- Edit Name Here -->
+          <h1>Your Name Here</h1>
+          <!-- Edit Title Here -->
+          <p class="hero-subtitle">Your Title Here (e.g., Web Developer | Designer | Student)</p>
+          <!-- Edit Intro Line Here -->
+          <p class="hero-intro">A short one-line introduction about who you are and what you do.</p>
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION: Skills are kept clearly visible for quick scanning -->
+      <section id="about" class="section container">
+        <h2>About Me</h2>
+        <!-- Edit About Description Here -->
+        <p>
+          I am a passionate creator focused on building meaningful digital experiences. This is
+          placeholder text you can replace with your personal bio, background, and goals.
+        </p>
+
+        <!-- Skills At A Glance: quick visible skill tags -->
+        <div class="skills-tags" aria-label="Core skills">
+          <!-- Edit or add skill tag text below -->
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Responsive Design</span>
+          <span class="skill-tag">UI/UX</span>
+        </div>
+
+        <!-- Skills Block: Edit skill names and percentages below -->
+        <div class="skills-grid">
+          <!-- Skill Item 1: Change skill name and --level value -->
+          <article class="glass-card skill-item">
+            <div class="skill-head">
+              <span>HTML</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar"><span style="--level: 90%"></span></div>
+          </article>
+
+          <!-- Skill Item 2: Change skill name and --level value -->
+          <article class="glass-card skill-item">
+            <div class="skill-head">
+              <span>CSS</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar"><span style="--level: 85%"></span></div>
+          </article>
+
+          <!-- Skill Item 3: Change skill name and --level value -->
+          <article class="glass-card skill-item">
+            <div class="skill-head">
+              <span>JavaScript</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar"><span style="--level: 80%"></span></div>
+          </article>
+
+          <!-- Skill Item 4: Change skill name and --level value -->
+          <article class="glass-card skill-item">
+            <div class="skill-head">
+              <span>UI/UX</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar"><span style="--level: 75%"></span></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION: Horizontal scroll with snap -->
+      <section id="projects" class="section reveal fade-up">
+        <div class="container">
+          <h2>Projects</h2>
+          <p>Here are sample projects. Replace content with your own work details.</p>
+        </div>
+
+        <!-- Edit Project Cards Below -->
+        <div class="projects-track" aria-label="Project showcase">
+          <!-- Project Card 1: Edit title, description, deploy link, details link -->
+          <article class="project-card glass-card">
+            <h3>Project Title 01</h3>
+            <p>A short placeholder project description explaining what this project is about.</p>
+            <div class="project-actions">
+              <!-- Replace href with your deployed project URL -->
+              <a href="https://example.com/live-project-1" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <!-- Replace href with your project details/code URL -->
+              <a href="#" class="btn btn-secondary">View More</a>
+            </div>
+          </article>
+
+          <!-- Project Card 2: Edit title, description, deploy link, details link -->
+          <article class="project-card glass-card">
+            <h3>Project Title 02</h3>
+            <p>A short placeholder project description explaining what this project is about.</p>
+            <div class="project-actions">
+              <!-- Replace href with your deployed project URL -->
+              <a href="https://example.com/live-project-2" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <!-- Replace href with your project details/code URL -->
+              <a href="#" class="btn btn-secondary">View More</a>
+            </div>
+          </article>
+
+          <!-- Project Card 3: Edit title, description, deploy link, details link -->
+          <article class="project-card glass-card">
+            <h3>Project Title 03</h3>
+            <p>A short placeholder project description explaining what this project is about.</p>
+            <div class="project-actions">
+              <!-- Replace href with your deployed project URL -->
+              <a href="https://example.com/live-project-3" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <!-- Replace href with your project details/code URL -->
+              <a href="#" class="btn btn-secondary">View More</a>
+            </div>
+          </article>
+
+          <!-- Project Card 4: Edit title, description, deploy link, details link -->
+          <article class="project-card glass-card">
+            <h3>Project Title 04</h3>
+            <p>A short placeholder project description explaining what this project is about.</p>
+            <div class="project-actions">
+              <!-- Replace href with your deployed project URL -->
+              <a href="https://example.com/live-project-4" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <!-- Replace href with your project details/code URL -->
+              <a href="#" class="btn btn-secondary">View More</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE / EDUCATION SECTION: Vertical timeline -->
+      <section id="experience" class="section container">
+        <h2>Experience & Education</h2>
+        <div class="timeline">
+          <!-- Timeline Entry 1: Edit year, title, description -->
+          <article class="timeline-item reveal slide-in">
+            <span class="year">2026</span>
+            <h3>Position / Degree Title</h3>
+            <p>Short placeholder description of your role, achievements, or study highlights.</p>
+          </article>
+
+          <!-- Timeline Entry 2: Edit year, title, description -->
+          <article class="timeline-item reveal slide-in">
+            <span class="year">2024</span>
+            <h3>Position / Degree Title</h3>
+            <p>Short placeholder description of your role, achievements, or study highlights.</p>
+          </article>
+
+          <!-- Timeline Entry 3: Edit year, title, description -->
+          <article class="timeline-item reveal slide-in">
+            <span class="year">2022</span>
+            <h3>Position / Degree Title</h3>
+            <p>Short placeholder description of your role, achievements, or study highlights.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION: Clean form with frontend validation -->
+      <section id="contact" class="section container reveal fade-up">
+        <h2>Contact Me</h2>
+        <form id="contact-form" class="glass-card contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+          <small class="error-message" id="error-name"></small>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="your@email.com" required />
+          <small class="error-message" id="error-email"></small>
+
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Write your message..."
+            required
+          ></textarea>
+          <small class="error-message" id="error-message"></small>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+
+        <!-- Backend Integration Note: Hook this form submit to your API/service in script.js -->
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
